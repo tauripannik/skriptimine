@@ -1,0 +1,23 @@
+#!/bin/bash
+#skript, mis väljastab sees tühja kujundi
+
+echo -n "Sisesta ridade arv: "
+read rida
+echo -n "Sisesta t2rnide arv reas: "
+read tarn
+
+for (( i=1; i<=rida; i++ ))
+do
+    echo -n "$i. "
+    for (( j=1; j<=tarn; j++ ))
+    do
+        if (( i==1 || i==rida || j==1 || j==tarn ))
+        then
+            echo -n "* "
+        else
+            echo -n "  "
+        fi
+    done
+    echo ""
+done
+
